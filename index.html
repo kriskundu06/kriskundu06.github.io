@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Krishanu Kundu – AI/ML & Data Science</title>
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -62,6 +62,7 @@ h2{font:400 clamp(2.4rem,6.5vw,4.25rem)/1 "Instrument Serif",Georgia,serif;margi
 .card p{margin:0 0 .75rem;color:#C9D2EA}.card a{color:#fff}
 .card h3{margin:0 0 .75rem;font:400 1.9rem/1.1 "Instrument Serif",Georgia,serif}
 .card .chips span{border-color:rgba(255,255,255,.2);color:#DCE3F8}.card .chips span:hover{background:#2F4BFF;border-color:#2F4BFF;color:#fff}
+.card .pr{border-color:rgba(255,255,255,.14)}.card .pr:first-child{border-top:0;padding-top:0}.card .pr:last-child{border-bottom:0;padding-bottom:0}.card .pr .n{color:#9FAED4}
 .card .btn{background:#2F4BFF;color:#fff}
 .iss{color:#9FAED4!important;font:500 .8rem var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .head{all:unset;box-sizing:border-box;display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;width:100%;cursor:pointer;align-items:center}
@@ -133,7 +134,7 @@ section{padding-block:clamp(3rem,9vw,5rem)}
 <div class="w hero" id="hero">
   <div class="nebula-wrap" aria-hidden="true"><canvas id="nebula"></canvas></div>
   <h1>I turn <span class="hw" tabindex="0">data<span class="tip"><b>Data</b>Pandas, NumPy, and SQL, plus engineered features like Sharpe, Sortino, and drawdown.</span></span> into <span class="hw" tabindex="0">working<span class="tip"><b>Working</b>Shipped, not just notebooks: FastAPI backends and React dashboards on Render and Vercel, and Streamlit apps.</span></span> <span class="hw r" tabindex="0">AI<span class="tip"><b>AI</b>PPO reinforcement learning, DistilBERT and FinBERT sentiment, and RAG with Gemini.</span></span>.</h1>
-  <p class="cap mono">Focusing on machine learning, reinforcement learning, AI engineering, AI security, data science and analytics.</p>
+  <p class="cap mono">Focusing on machine learning, reinforcement learning, AI security, data science and analytics.</p>
   <div class="row"><a class="btn" href="#work">View work ↗</a>
     <a class="lnk mono" href="https://github.com/kriskundu06/" target="_blank" rel="noopener">github ↗ /kriskundu06</a>
     <a class="lnk mono" href="https://www.linkedin.com/in/krishanu-kundu06/" target="_blank" rel="noopener">linkedin ↗ /krishanu-kundu06</a></div>
@@ -152,23 +153,23 @@ section{padding-block:clamp(3rem,9vw,5rem)}
 <section id="tools"><div class="w">
   <p class="lab mono">[ Toolbox ]</p>
   <h2>The tools I <i>reach for.</i></h2>
-  <div>
+  <div class="stage"><div class="cards"><article class="card">
     <div class="pr"><span class="n mono">Languages</span><div class="chips"><span>Python</span><span>Java</span><span>C</span><span>C++</span><span>JavaScript</span><span>Scala</span><span>SQL</span></div></div>
     <div class="pr"><span class="n mono">ML and data</span><div class="chips"><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Hugging Face</span><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Matplotlib</span><span>Seaborn</span></div></div>
     <div class="pr"><span class="n mono">Frameworks</span><div class="chips"><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Streamlit</span><span>Gymnasium</span><span>Stable-Baselines3</span></div></div>
     <div class="pr"><span class="n mono">Tools and cloud</span><div class="chips"><span>Git</span><span>GitHub</span><span>AWS</span><span>Tableau</span><span>Excel</span><span>Jupyter</span><span>Google Colab</span><span>Render</span><span>Vercel</span><span>Apache Spark</span></div></div>
     <div class="pr"><span class="n mono">Also learnt</span><div class="chips"><span>Backend development</span><span>AI security and guardrails</span><span>LLMs</span><span>Fine-tuning</span></div></div>
     <div class="pr"><span class="n mono">Learning now</span><div class="chips"><span>Power BI</span><span>Containerization</span></div></div>
-  </div>
+  </article></div></div>
 </div></section>
 
 <section id="work"><div class="w">
   <p class="lab mono">[ Work ]</p>
   <h2>Things I’ve <i>built.</i></h2>
-  <div class="stage"><div class="cards"><article class="card open"><h3><button class="head" aria-expanded="true" aria-controls="p1"><span class="tags"><span class="tag">[01]</span><span class="tag">RAG</span></span><span class="name">FinOpera - Due Diligence Platform</span><span class="stack">Gemini 3.5 Flash Lite · Python</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p1"><div><p>A RAG-based due diligence platform for company financials. Upload financial PDFs and it calculates debt, assets, and liquidity. An Ask AI feature, powered by Gemini 3.5 Flash Lite, answers questions from the uploaded documents.</p><p><a href="https://github.com/kriskundu06/finopera" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
-<article class="card"><h3><button class="head" aria-expanded="false" aria-controls="p2"><span class="tags"><span class="tag">[02]</span><span class="tag">Reinforcement learning</span></span><span class="name">Investfolio - Smart Portfolio Manager</span><span class="stack">PPO · FastAPI · React</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p2"><div><p>A PPO-based portfolio manager with a custom Gymnasium environment that shifts allocation across the S&amp;P 500, NASDAQ, Gold, Oil, and NIFTY 50. On 2023–2025 backtesting it returned 66.4% in total, 19.9% CAGR, and a 1.87 Sharpe ratio. FinBERT sentiment experiments and FastAPI endpoints feed a React and TypeScript dashboard on Render and Vercel. I’m still adding more features.</p><p><a href="https://github.com/kriskundu06/investfolio" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
-<article class="card"><h3><button class="head" aria-expanded="false" aria-controls="p3"><span class="tags"><span class="tag">[03]</span><span class="tag">Machine learning</span></span><span class="name">TrakCyclon - Cyclone Path Predictor</span><span class="stack">Random Forest · XGBoost · FastAPI · OpenStreetMap</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p3"><div><p>A machine learning system that predicts cyclone trajectories over the North Indian Ocean, covering the Bay of Bengal and the Arabian Sea. It learns from historical cyclone data to forecast future storm positions with Random Forest and XGBoost. An OpenStreetMap view shows the predicted paths, and a FastAPI backend serves the forecasts.</p><p><a href="https://github.com/kriskundu06/" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
-<article class="card"><h3><button class="head" aria-expanded="false" aria-controls="p4"><span class="tags"><span class="tag">[04]</span><span class="tag">AI security</span></span><span class="name">Red Team vs. Blue Team: AI Security Arena</span><span class="stack">Guardrails · LLM red teaming</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p4"><div><p>An interactive arena where attackers and defenders go head to head against an AI system. The biggest lesson wasn’t about better prompt engineering.</p><p>Prompt guardrails, regex filters, and DLP slow attackers down, but true resilience comes from architecture. An LLM cannot leak a secret it never possesses.</p><p><a href="https://github.com/kriskundu06/red-vs-blue" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
+  <div class="stage"><div class="cards"><article class="card open"><h3><button class="head" aria-expanded="true" aria-controls="p1"><span class="tags"><span class="tag">[01]</span><span class="tag">RAG</span></span><span class="name">FinOpera - Due Diligence Platform</span><span class="stack">Python · FastAPI · LLMs · RAG · Supabase · React · TypeScript</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p1"><div><p>Built an AI-powered financial analysis platform combining document extraction, RAG-based question answering, and semantic caching. Reduced repeated-query latency from 15.632 seconds to 47 milliseconds (99.70% reduction) through semantic caching, with 28 passing backend tests.</p><p><a href="https://github.com/kriskundu06/finopera" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
+<article class="card"><h3><button class="head" aria-expanded="false" aria-controls="p2"><span class="tags"><span class="tag">[02]</span><span class="tag">Reinforcement learning</span></span><span class="name">Investfolio - Smart Portfolio Manager</span><span class="stack">Python · A2C · Stable-Baselines3 · Gymnasium · FastAPI · React · TypeScript</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p2"><div><p>Developed an intelligent portfolio optimization system using Advantage Actor-Critic (A2C) to dynamically allocate investments across five asset classes. Its 2023–2025 historical backtest achieved 84.62% cumulative returns, 22.68% CAGR, a 2.38 Sharpe ratio, and −5.51% maximum drawdown.</p><p><a href="https://github.com/kriskundu06/investfolio" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
+<article class="card"><h3><button class="head" aria-expanded="false" aria-controls="p3"><span class="tags"><span class="tag">[03]</span><span class="tag">Machine learning</span></span><span class="name">TrakCyclon - Cyclone Path Predictor</span><span class="stack">Python · XGBoost · FastAPI · React · TypeScript · Leaflet</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p3"><div><p>Developed a machine learning system to predict cyclone trajectories across the North Indian Ocean using historical meteorological data and XGBoost. Achieved mean prediction errors of 25.02 km (6h), 56.45 km (12h), and 131.15 km (24h), outperforming the fixed-horizon baseline across all forecast intervals.</p><p><a href="https://github.com/kriskundu06/" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
+<article class="card"><h3><button class="head" aria-expanded="false" aria-controls="p4"><span class="tags"><span class="tag">[04]</span><span class="tag">AI security</span></span><span class="name">Red Team vs. Blue Team: AI Security Arena</span><span class="stack">Guardrails · LLM red teaming</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p4"><div><p>Built an interactive AI security arena where adversarial Red Team agents attempt to extract protected secrets from Blue Team agents through prompt injection, roleplay, obfuscation, and multi-turn manipulation. Implemented 7 escalating defense layers, spanning input validation, injection detection, encoding normalization, access control, behavioral lockouts, output DLP, and an air-gapped zero-knowledge vault. Supports both adaptive simulation and live LLM-versus-LLM adversarial testing.</p><p><a href="https://github.com/kriskundu06/red-vs-blue" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
 <article class="card"><h3><button class="head" aria-expanded="false" aria-controls="p5"><span class="tags"><span class="tag">[05]</span><span class="tag">NLP</span></span><span class="name">SentimentScan</span><span class="stack">DistilBERT · Hugging Face · Streamlit · Plotly</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p5"><div><p>A customer sentiment platform for text and CSV reviews. It runs a Transformer model over the reviews and shows the results in interactive charts so you can explore what customers are saying.</p><p><a href="https://github.com/kriskundu06/SentimentScan" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article>
 <article class="card"><h3><button class="head" aria-expanded="false" aria-controls="p6"><span class="tags"><span class="tag">[06]</span><span class="tag">Recommender</span></span><span class="name">CinemaWatch</span><span class="stack">Scikit-learn · Streamlit</span><span class="plus" aria-hidden="true"></span></button></h3><div class="more" id="p6"><div><p>A movie recommendation system built on the Kaggle TMDB 5000 dataset. Pick a movie and the app suggests similar ones, using a Streamlit interface over a Scikit-learn model.</p><p><a href="https://github.com/kriskundu06/cinema-watch" target="_blank" rel="noopener">Source on GitHub</a></p></div></div></article></div></div>
 </div></section>
@@ -178,7 +179,7 @@ section{padding-block:clamp(3rem,9vw,5rem)}
   <h2>Where I’m <i>learning.</i></h2>
   <div>
     <div class="pr"><span class="n mono">2024 — 2028</span><div><h3>Kalinga Institute of Industrial Technology (KIIT)</h3><p class="st mono">B.Tech, Computer Science and Engineering (Data Science)</p><p>CGPA 8.56 / 10</p><div class="meter" role="img" aria-label="CGPA 8.56 out of 10"><span></span></div></div></div>
-    <div class="pr"><span class="n mono">2019 — 2024</span><div><h3>Delhi Public School, Panvel, Navi Mumbai</h3><p class="st mono">Maharashtra· CBSE</p><p>Class XII (PCMCS): 88%</p><p>Class X: 95%</p></div></div>
+    <div class="pr"><span class="n mono">2019 — 2024</span><div><h3>Delhi Public School, Panvel</h3><p class="st mono">Navi Mumbai · CBSE</p><p>Class XII (PCMCS): 88%</p><p>Class X: 95%</p></div></div>
   </div>
 </div></section>
 
@@ -212,7 +213,7 @@ section{padding-block:clamp(3rem,9vw,5rem)}
 </div></section>
 </main>
 
-<footer><div class="w mono"><span>© 2026 Krishanu Kundu</span><a href="#top" id="up">Back to top ↑</a></div></footer>
+<footer><div class="w mono"><span>© 2026 Krishanu Kundu · B.Tech CSE, KIIT University (2024–2028)</span><span>Mumbai, Maharashtra · <a href="#top" id="up">Back to top ↑</a></span></div></footer>
 <a class="rp mono" href="#resume" title="Go to résumé">Résumé</a>
 <button class="totop" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
 
